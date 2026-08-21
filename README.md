@@ -7,10 +7,8 @@ Built with **Next.js**, **TypeScript**, **Tailwind CSS**, and real-time communic
 ---
 
 ## 🔗 Live Links
-
-* **Live Application:** 
-* **Chat Workspace:** 
-* **Landing Page:** 
+* **Chat Workspace:** [https://pulse-chat-five-sigma.vercel.app/chat](https://pulse-chat-five-sigma.vercel.app/chat)
+* **Landing Page:** [https://pulse-chat-five-sigma.vercel.app/](https://pulse-chat-five-sigma.vercel.app/chat)
 * **API Documentation:** ./docs/API_DOC.md
 
 ---
